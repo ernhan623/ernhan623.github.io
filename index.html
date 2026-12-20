@@ -1,165 +1,1675 @@
-<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Massively by HTML5 UP</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teo Ern Han · E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #F0EFDE;        /* Warm Cream Paper */
+      --bg-sage: #BAC09C;        /* Sage Green Card */
+      --bg-moss: #C5CCB1;        /* Soft Moss Surface */
+      --bg-sticker: #F7F8F4;     /* Warm White Sticker Border */
+      --ink-primary: #262A23;    /* Olive Charcoal Ink */
+      --ink-secondary: #5A5655;  /* Muted Warm Gray */
+      --ink-espresso: #313029;   /* Deep Espresso Outline */
+      --accent-yellow: #E9D453;  /* Vintage Mustard Yellow */
+      --accent-red: #DA4A43;     /* Film Brick Red */
+      --accent-orange: #CD6432;  /* Terracotta Orange */
+      --accent-blue: #4373B2;    /* Retro Denim Blue */
+      --accent-mint: #69B59A;    /* Soft Mint Teal */
+      --accent-blush: #F4CFCB;   /* Pale Brick Tint */
 
-		<!-- Wrapper -->
-			<div id="wrapper" class="fade-in">
+      --font-display: "Fraunces", Georgia, serif;
+      --font-hand: "Caveat", cursive;
+      --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-				<!-- Intro -->
-					<div id="intro">
-						<h1>ERN HAN'S<br />
-						E-PORTFOLIO</h1>
-						<p>My name is Teo Ern Han, a 1st year student in Bachelor of Computer Science ( Data Engineering ) at University of Technology Malaysia</a><br />
-						.</p>
-						<ul class="actions">
-							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
-						</ul>
-					</div>
+      --radius-card: 22px;
+      --radius-photo: 12px;
+      --shadow-sticker: 0 8px 20px rgba(38, 42, 35, 0.13);
+      --shadow-lift: 0 14px 28px rgba(38, 42, 35, 0.22);
+    }
 
-				<!-- Header -->
-					<header id="header">
-						<a href="https://github.com/ernhan623" class="logo">MY GITHUB PROFILE</a>
-					</header>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: var(--font-body);
+      overflow-x: hidden;
+    }
 
-				<!-- Nav -->
-					<nav id="nav">
-						<ul class="links">
-							<li class="active"><a href="#about">About Me🍁</a></li>
-							<li><a href="#academics">Academics</a></li>
-							<li><a href="#education">Education</a></li>
-							<li><a href="#leadership">Leadership</a></li>
-							<li><a href="#achievement">Achievements</a></li>
-							<li><a href="#skills">Skills</a></li>
-						</ul>
-						<ul class="icons">
-							<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-							<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-							<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-							<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-						</ul>
-					</nav>
+    /* Subtle analog paper grain */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 999;
+      opacity: 0.04;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
 
-				<!-- Main -->
-                <div id="main">
- <section id="about" class="post">
-  <div style="display:flex; flex-direction:row-reverse; flex-wrap:wrap; align-items:flex-start; justify-content:center; gap:2em; text-align:left;">
-    <img src="images/me.jpg" alt="Photo of Teo Ern Han" style="width:300px; max-width:100%; border-radius:50%;">
-    <div style="flex:1 1 300px;">
-      <h2>About Me 🍁</h2>
-      <p>Hi, I'm TEO ERN HAN, a Computer Science (Data Engineering) student at Universiti Teknologi Malaysia (UTM).</p>
-      <p>I'm passionate about turning raw data into meaningful insights that drive smarter decisions. 💡</p>
-      <p>⛰️ From Tangkak, Johor.<br>
-      📩 Contact: teoernhan@graduate.utm.my<br>
-      💫 Dream big, even broken dreams leave big pieces.</p>
+    button { font-family: inherit; cursor: pointer; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.9em;
+      background: rgba(247, 248, 244, 0.85);
+      padding: 1px 5px;
+      border-radius: 5px;
+      border: 1px solid rgba(49, 48, 41, 0.18);
+    }
+
+    /* ================== COVER GATE (ENTRANCE) ================== */
+    .cover-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background:
+        radial-gradient(circle at 15% 22%, rgba(186, 192, 156, 0.55) 0%, transparent 45%),
+        radial-gradient(circle at 84% 78%, rgba(233, 212, 83, 0.30) 0%, transparent 42%),
+        var(--bg-page);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      transition: transform 0.72s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.6s ease;
+    }
+    .cover-gate.is-hidden {
+      transform: translateY(-102%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .cover-card {
+      position: relative;
+      width: min(900px, 100%);
+      background: var(--bg-sage);
+      border: 2px solid var(--ink-espresso);
+      border-radius: 28px;
+      padding: clamp(28px, 5vw, 52px);
+      box-shadow: 10px 10px 0 var(--ink-espresso);
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .cover-hand {
+      font-family: var(--font-hand);
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--ink-espresso);
+      margin-bottom: 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .cover-kicker {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.08em;
+      background: var(--bg-sticker);
+      border: 1.5px solid var(--ink-espresso);
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .cover-title {
+      font-family: var(--font-display);
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.08;
+      margin: 0 0 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .hl-yellow {
+      background: linear-gradient(transparent 56%, var(--accent-yellow) 56%, var(--accent-yellow) 92%, transparent 92%);
+      padding: 0 6px;
+    }
+
+    .cover-sub {
+      color: var(--ink-espresso);
+      font-size: 15px;
+      line-height: 1.7;
+      margin: 0 0 28px;
+      max-width: 44ch;
+    }
+
+    .btn-enter {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--ink-espresso);
+      color: var(--bg-sticker);
+      border: 2px solid var(--ink-espresso);
+      border-radius: 999px;
+      padding: 14px 30px;
+      font-size: 15.5px;
+      font-weight: 700;
+      box-shadow: 4px 4px 0 var(--accent-yellow);
+      transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-enter:hover {
+      background: var(--accent-yellow);
+      color: var(--ink-espresso);
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--ink-espresso);
+    }
+    .btn-enter:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--ink-espresso);
+    }
+    .btn-enter .arrow { transition: transform 0.2s ease; display: inline-block; }
+    .btn-enter:hover .arrow { transform: translateX(4px); }
+
+    .cover-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .portrait-polaroid {
+      width: min(290px, 100%);
+      background: var(--bg-sticker);
+      padding: 12px 12px 24px;
+      border-radius: 16px;
+      border: 1.5px solid var(--ink-espresso);
+      box-shadow: var(--shadow-sticker);
+      transform: rotate(2.5deg);
+      transition: transform 0.35s ease;
+    }
+    .portrait-polaroid:hover { transform: rotate(0deg) scale(1.03); }
+
+    .portrait-slot {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 10px;
+      border: 2px dashed rgba(49, 48, 41, 0.35);
+      background:
+        repeating-linear-gradient(
+          -45deg,
+          rgba(197, 204, 177, 0.35),
+          rgba(197, 204, 177, 0.35) 10px,
+          rgba(240, 239, 222, 0.65) 10px,
+          rgba(240, 239, 222, 0.65) 20px
+        );
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+      color: var(--ink-espresso);
+      gap: 8px;
+    }
+    .portrait-slot span.slot-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      background: var(--bg-sticker);
+      border: 1px solid var(--ink-espresso);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .portrait-slot p {
+      font-size: 12.5px;
+      margin: 0;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+    .polaroid-cap {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-secondary);
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .float-sticker {
+      position: absolute;
+      pointer-events: none;
+      filter: drop-shadow(0 6px 10px rgba(38, 42, 35, 0.16));
+      animation: bob 4.2s ease-in-out infinite;
+    }
+    .float-sticker.s1 { width: 72px; top: -22px; left: -14px; --rot: -10deg; animation-delay: 0s; }
+    .float-sticker.s2 { width: 78px; bottom: -18px; right: -16px; --rot: 8deg; animation-delay: 1s; }
+    .float-sticker.s3 { width: 66px; top: 18px; right: -22px; --rot: 12deg; animation-delay: 0.5s; }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0) rotate(var(--rot, 0deg)); }
+      50% { transform: translateY(-8px) rotate(calc(var(--rot, 0deg) + 3deg)); }
+    }
+
+    /* ================== MAIN SHELL ================== */
+    .site-shell {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 20px 72px;
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease 0.2s, transform 0.6s ease 0.2s;
+    }
+    .site-shell.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(240, 239, 222, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1.5px dashed var(--ink-espresso);
+      margin: 0 -20px 28px;
+      padding: 12px 20px;
+    }
+    .site-nav-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .nav-brand {
+      background: transparent;
+      border: 0;
+      padding: 4px 2px;
+      font-family: var(--font-hand);
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--ink-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-brand .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent-red);
+      border: 1.5px solid var(--ink-espresso);
+      display: inline-block;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .nav-btn {
+      background: transparent;
+      border: 1.5px solid transparent;
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      transition: all 0.2s ease;
+    }
+    .nav-btn:hover {
+      border-color: var(--ink-espresso);
+      background: var(--bg-sticker);
+    }
+    .nav-btn.is-active {
+      background: var(--accent-yellow);
+      border-color: var(--ink-espresso);
+      box-shadow: 2px 2px 0 var(--ink-espresso);
+    }
+    .nav-btn.btn-cover {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      border-color: var(--ink-espresso);
+      background: var(--bg-sticker);
+    }
+    .nav-btn.btn-cover:hover {
+      background: var(--accent-red);
+      color: var(--bg-sticker);
+    }
+
+    /* Views */
+    .view-panel {
+      display: none;
+      animation: viewIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .view-panel.is-active { display: block; }
+    @keyframes viewIn {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Buttons */
+    .btn-primary, .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border-radius: 999px;
+      padding: 10px 20px;
+      font-size: 13.5px;
+      font-weight: 700;
+      border: 1.5px solid var(--ink-espresso);
+      transition: all 0.2s ease;
+    }
+    .btn-primary {
+      background: var(--ink-espresso);
+      color: var(--bg-sticker);
+      box-shadow: 3px 3px 0 var(--accent-yellow);
+    }
+    .btn-primary:hover {
+      background: var(--accent-red);
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 4px 0 var(--ink-espresso);
+    }
+    .btn-outline {
+      background: var(--bg-sticker);
+      color: var(--ink-espresso);
+    }
+    .btn-outline:hover {
+      background: var(--accent-yellow);
+      transform: translate(-1px, -1px);
+      box-shadow: 3px 3px 0 var(--ink-espresso);
+    }
+
+    /* Section Headings */
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(22px, 3vw, 28px);
+      margin: 0;
+    }
+    .section-sub {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin: 4px 0 0;
+      line-height: 1.5;
+    }
+
+    /* ================== ABOUT VIEW ================== */
+    .hero-panel {
+      background: var(--bg-sage);
+      border: 2px solid var(--ink-espresso);
+      border-radius: var(--radius-card);
+      padding: clamp(24px, 4vw, 40px);
+      box-shadow: 6px 6px 0 var(--ink-espresso);
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+    .hero-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      background: var(--bg-sticker);
+      border: 1.5px solid var(--ink-espresso);
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 3.8vw, 38px);
+      line-height: 1.2;
+      margin: 0 0 12px;
+    }
+    .hero-desc {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--ink-espresso);
+      margin: 0 0 18px;
+    }
+    .chip-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+    .stamp-chip {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      background: var(--bg-sticker);
+      border: 1.5px solid var(--ink-espresso);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .stamp-chip.y { background: var(--accent-yellow); }
+    .stamp-chip.m { background: #C8E6DB; }
+    .stamp-chip.b { background: #D8E4F3; }
+
+    .hero-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Profile mini card */
+    .profile-card {
+      background: var(--bg-sticker);
+      padding: 12px 12px 18px;
+      border-radius: 16px;
+      border: 1.5px solid var(--ink-espresso);
+      box-shadow: var(--shadow-sticker);
+      transform: rotate(-2deg);
+      transition: transform 0.3s ease;
+    }
+    .profile-card:hover { transform: rotate(0deg) scale(1.02); }
+    .profile-card .portrait-slot { aspect-ratio: 4 / 3; }
+
+    /* Draggable Sticker Board */
+    .sticker-board {
+      position: relative;
+      height: 260px;
+      background:
+        radial-gradient(var(--ink-secondary) 0.75px, transparent 0.75px) 0 0 / 22px 22px,
+        var(--bg-sticker);
+      border: 2px dashed var(--ink-espresso);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      margin-bottom: 28px;
+      touch-action: none;
+      user-select: none;
+    }
+    .board-hint {
+      position: absolute;
+      bottom: 10px;
+      right: 14px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-secondary);
+      background: rgba(240, 239, 222, 0.92);
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(49, 48, 41, 0.25);
+      pointer-events: none;
+    }
+    .drag-sticker {
+      position: absolute;
+      cursor: grab;
+      filter: drop-shadow(0 6px 10px rgba(38, 42, 35, 0.16));
+      transition: transform 0.2s ease, filter 0.2s ease;
+      transform-origin: center;
+      user-select: none;
+    }
+    .drag-sticker:hover {
+      filter: drop-shadow(0 10px 16px rgba(38, 42, 35, 0.24));
+      transform: scale(1.08) rotate(3deg);
+    }
+    .drag-sticker.is-dragging {
+      cursor: grabbing;
+      z-index: 20;
+      transition: none;
+      transform: scale(1.12);
+    }
+
+    /* Quick Academic Stats Grid */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .info-card {
+      background: var(--bg-moss);
+      border: 1.5px solid var(--ink-espresso);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: 3px 3px 0 var(--ink-espresso);
+      transition: transform 0.2s ease;
+    }
+    .info-card:hover { transform: translateY(-3px); }
+    .info-tag {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      background: var(--accent-yellow);
+      border: 1px solid var(--ink-espresso);
+      padding: 2px 8px;
+      border-radius: 999px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+    .info-card h3 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      margin: 0 0 6px;
+    }
+    .info-card p {
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--ink-espresso);
+      margin: 0;
+    }
+
+    /* ================== SELECTED WORK VIEW ================== */
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .filter-pill {
+      background: var(--bg-sticker);
+      border: 1.5px solid var(--ink-espresso);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    .filter-pill:hover { background: var(--bg-moss); }
+    .filter-pill.is-active {
+      background: var(--ink-espresso);
+      color: var(--bg-sticker);
+    }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 22px;
+      align-items: start;
+    }
+    .work-card {
+      background: var(--bg-sticker);
+      padding: 12px 12px 18px;
+      border-radius: 16px;
+      border: 1.5px solid var(--ink-espresso);
+      box-shadow: var(--shadow-sticker);
+      cursor: pointer;
+      transition: transform 0.26s ease, box-shadow 0.26s ease;
+      position: relative;
+    }
+    .work-card:nth-child(odd) { transform: rotate(-1.2deg); }
+    .work-card:nth-child(even) { transform: rotate(1.1deg); }
+    .work-card:hover {
+      transform: rotate(0deg) translateY(-5px) scale(1.02);
+      box-shadow: var(--shadow-lift);
+    }
+    .work-tape {
+      position: absolute;
+      top: -9px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 68px;
+      height: 18px;
+      background: rgba(233, 212, 83, 0.72);
+      border: 1px solid rgba(49, 48, 41, 0.22);
+      border-radius: 2px;
+    }
+    .work-cover {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 10px;
+      border: 1.5px solid var(--ink-espresso);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 16px;
+      text-align: center;
+    }
+    .work-cover .cover-code {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      background: rgba(247, 248, 244, 0.9);
+      border: 1px solid var(--ink-espresso);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .work-meta {
+      margin-top: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .work-title { font-weight: 700; font-size: 15px; }
+    .work-badge {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      background: var(--bg-page);
+      border: 1px solid var(--ink-espresso);
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .work-desc {
+      margin: 6px 0 0;
+      font-size: 13px;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+    }
+
+    /* ================== REFLECTION VIEW ================== */
+    .reflection-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+    .journal-card {
+      background: var(--bg-sticker);
+      border: 1.5px solid var(--ink-espresso);
+      border-radius: 18px;
+      padding: 22px 20px;
+      box-shadow: 4px 4px 0 var(--ink-espresso);
+      position: relative;
+    }
+    .journal-card .washi {
+      position: absolute;
+      top: -10px;
+      left: 22px;
+      width: 64px;
+      height: 18px;
+      border: 1px solid rgba(49, 48, 41, 0.25);
+      transform: rotate(-3deg);
+    }
+    .journal-card h3 {
+      font-family: var(--font-display);
+      font-size: 20px;
+      margin: 6px 0 10px;
+    }
+    .journal-card p {
+      font-size: 14px;
+      line-height: 1.72;
+      color: var(--ink-espresso);
+      margin: 0;
+    }
+    .journal-card .date-stamp {
+      margin-top: 14px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-secondary);
+    }
+
+    .note-form {
+      background: var(--bg-sage);
+      border: 2px solid var(--ink-espresso);
+      border-radius: var(--radius-card);
+      padding: 20px;
+      box-shadow: 5px 5px 0 var(--ink-espresso);
+      display: grid;
+      gap: 12px;
+    }
+    .note-form input[type="text"], .note-form textarea {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1.5px solid var(--ink-espresso);
+      border-radius: 12px;
+      background: var(--bg-sticker);
+      font-family: var(--font-body);
+      font-size: 14px;
+      color: var(--ink-primary);
+    }
+    .note-form textarea { min-height: 82px; resize: vertical; }
+    .note-form-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .color-picker-row { display: flex; align-items: center; gap: 8px; }
+    .color-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid var(--ink-espresso);
+      cursor: pointer;
+    }
+    .color-dot.is-selected { transform: scale(1.22); box-shadow: 0 0 0 2px var(--ink-espresso); }
+
+    .note-del {
+      background: transparent;
+      border: 1px solid rgba(49, 48, 41, 0.35);
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: 11px;
+      color: var(--ink-espresso);
+      margin-left: 8px;
+    }
+    .note-del:hover {
+      background: var(--accent-red);
+      color: var(--bg-sticker);
+      border-color: var(--ink-espresso);
+    }
+
+    /* ================== STYLE & CANVA VIEW ================== */
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .swatch-card {
+      background: var(--bg-sticker);
+      border: 1.5px solid var(--ink-espresso);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 3px 3px 0 var(--ink-espresso);
+      cursor: pointer;
+      text-align: left;
+      padding: 0;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .swatch-card:hover { transform: translateY(-3px); box-shadow: 5px 5px 0 var(--ink-espresso); }
+    .swatch-color { height: 76px; width: 100%; border-bottom: 1.5px solid var(--ink-espresso); }
+    .swatch-info { padding: 10px 12px; }
+    .swatch-name { font-weight: 700; font-size: 13.5px; color: var(--ink-primary); }
+    .swatch-hex { font-family: var(--font-mono); font-size: 12px; color: var(--ink-secondary); margin-top: 2px; }
+    .swatch-role { font-size: 11.5px; color: var(--ink-secondary); margin-top: 4px; }
+
+    .code-box {
+      background: var(--ink-espresso);
+      color: var(--bg-page);
+      border-radius: 18px;
+      padding: 20px;
+      border: 2px solid var(--ink-primary);
+      box-shadow: 5px 5px 0 var(--bg-sage);
+      margin-bottom: 22px;
+    }
+    .code-box-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .code-box pre {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      line-height: 1.65;
+      overflow-x: auto;
+    }
+    .canva-tip {
+      background: var(--bg-sage);
+      border: 1.5px solid var(--ink-espresso);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 4px 4px 0 var(--ink-espresso);
+    }
+    .canva-tip h3 { font-family: var(--font-display); margin: 0 0 8px; font-size: 20px; }
+    .canva-tip ol { margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.75; }
+
+    /* ================== MODAL & TOAST ================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(38, 42, 35, 0.65);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.is-open { display: flex; animation: fadeIn 0.2s ease; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+    .modal-card {
+      background: var(--bg-sticker);
+      border: 2px solid var(--ink-espresso);
+      border-radius: 20px;
+      box-shadow: 8px 8px 0 var(--ink-espresso);
+      max-width: 640px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 24px;
+      position: relative;
+      animation: popIn 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes popIn {
+      from { transform: scale(0.92) translateY(10px); opacity: 0; }
+      to { transform: scale(1) translateY(0); opacity: 1; }
+    }
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--accent-yellow);
+      border: 1.5px solid var(--ink-espresso);
+      font-size: 18px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-close:hover { background: var(--accent-red); color: var(--bg-sticker); }
+    .modal-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      background: var(--bg-sage);
+      border: 1px solid var(--ink-espresso);
+      padding: 3px 10px;
+      border-radius: 999px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+    .modal-card h3 {
+      font-family: var(--font-display);
+      font-size: 26px;
+      margin: 0 0 10px;
+    }
+    .modal-card p {
+      font-size: 14.5px;
+      line-height: 1.7;
+      color: var(--ink-espresso);
+      margin: 0 0 14px;
+    }
+    .modal-placeholder {
+      border: 2px dashed rgba(49, 48, 41, 0.35);
+      border-radius: 12px;
+      padding: 18px;
+      background: var(--bg-page);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-secondary);
+      text-align: center;
+      margin-top: 10px;
+    }
+    .modal-photo {
+      width: 100%;
+      max-height: 260px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1.5px solid var(--ink-espresso);
+      margin-top: 10px;
+      display: block;
+    }
+    .modal-section-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+      margin: 16px 0 6px;
+      font-weight: 700;
+    }
+    .modal-reflection {
+      background: var(--bg-page);
+      border: 1.5px solid var(--ink-espresso);
+      border-left: 5px solid var(--bg-sage);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 14px;
+      line-height: 1.65;
+      color: var(--ink-primary);
+    }
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-top: 18px;
+    }
+    .btn-linkedin {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #0A66C2;
+      color: #F7F8F4;
+      border: 1.5px solid var(--ink-espresso);
+      border-radius: 999px;
+      padding: 10px 20px;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 3px 3px 0 var(--ink-espresso);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-linkedin:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 4px 0 var(--ink-espresso);
+    }
+    .btn-linkedin.is-disabled {
+      background: var(--bg-moss);
+      color: var(--ink-secondary);
+      cursor: default;
+      box-shadow: none;
+      pointer-events: none;
+    }
+    .work-cover-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      z-index: 300;
+      background: var(--ink-espresso);
+      color: var(--bg-sticker);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1.5px solid var(--accent-yellow);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+    }
+    .toast.is-show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .site-footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 1.5px dashed var(--ink-espresso);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-secondary);
+    }
+
+    @media (max-width: 780px) {
+      .cover-card, .hero-panel { grid-template-columns: 1fr; }
+      .info-grid { grid-template-columns: 1fr; }
+      .float-sticker.s3 { right: -4px; top: -12px; }
+      .float-sticker.s2 { right: -4px; bottom: -12px; }
+      .sticker-board { height: 300px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============== 1. COVER GATE (ENTRANCE) ============== -->
+  <section class="cover-gate" id="coverGate" aria-label="Portfolio Cover">
+    <div class="cover-card">
+      <div>
+        <div class="cover-hand">Teo Ern Han</div>
+        <div class="cover-kicker">VOL.01 · SCST1133 · UTM 2026</div>
+        <h1 class="cover-title">Computer Science<br /><span class="hl-yellow">E-Portfolio</span></h1>
+        <p class="cover-sub">
+          1st year student in Bachelor of Computer Science (Data Engineering) at Universiti Teknologi Malaysia (UTM) — documenting coursework, design thinking prototyping, programming projects, and reflections.
+        </p>
+        <button type="button" class="btn-enter" id="enterBtn">
+          <span>Enter Portfolio</span>
+          <span class="arrow">→</span>
+        </button>
+      </div>
+
+      <div class="cover-visual">
+        <div class="portrait-polaroid">
+        <img src="assets/student card photo.jpg" alt="Teo Ern Han" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block;" />
+          <div class="polaroid-cap">FIG.01 — TEO ERN HAN</div>
+        </div>
+
+        <!-- Original retro zine SVG stickers (no celebrity photos) -->
+        <svg class="float-sticker s1" viewBox="0 0 80 80" aria-hidden="true">
+          <path d="M40 6 L49 28 L72 30 L54 45 L60 68 L40 55 L20 68 L26 45 L8 30 L31 28 Z" fill="#F7F8F4" stroke="#F7F8F4" stroke-width="8" stroke-linejoin="round"/>
+          <path d="M40 6 L49 28 L72 30 L54 45 L60 68 L40 55 L20 68 L26 45 L8 30 L31 28 Z" fill="#DA4A43" stroke="#313029" stroke-width="2.5" stroke-linejoin="round"/>
+        </svg>
+        <svg class="float-sticker s2" viewBox="0 0 110 76" aria-hidden="true">
+          <rect x="6" y="14" width="98" height="54" rx="12" fill="#F7F8F4" stroke="#F7F8F4" stroke-width="8"/>
+          <rect x="10" y="18" width="90" height="46" rx="8" fill="#E9D453" stroke="#313029" stroke-width="2.5"/>
+          <rect x="20" y="10" width="22" height="10" rx="3" fill="#313029"/>
+          <circle cx="56" cy="41" r="15" fill="#F7F8F4" stroke="#313029" stroke-width="2.5"/>
+          <circle cx="56" cy="41" r="8" fill="#313029"/>
+          <circle cx="53" cy="38" r="2.5" fill="#F7F8F4"/>
+          <rect x="78" y="25" width="12" height="7" rx="2" fill="#DA4A43"/>
+        </svg>
+        <svg class="float-sticker s3" viewBox="0 0 88 64" aria-hidden="true">
+          <path d="M22 48 H68 A12 12 0 0 0 68 24 A16 16 0 0 0 37 18 A13 13 0 0 0 22 48 Z" fill="#F7F8F4" stroke="#F7F8F4" stroke-width="8" stroke-linejoin="round"/>
+          <path d="M22 48 H68 A12 12 0 0 0 68 24 A16 16 0 0 0 37 18 A13 13 0 0 0 22 48 Z" fill="#4373B2" stroke="#313029" stroke-width="2.5" stroke-linejoin="round"/>
+          <text x="44" y="40" text-anchor="middle" fill="#F7F8F4" font-family="Space Mono, monospace" font-size="11" font-weight="700">AWS</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 2. MAIN PORTFOLIO SHELL ============== -->
+  <div class="site-shell" id="siteShell">
+    <header class="site-nav">
+      <div class="site-nav-inner">
+        <button type="button" class="nav-brand" data-nav="about">
+          <span class="dot"></span>
+          <span>Ern Han’s Portfolio</span>
+        </button>
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <button type="button" class="nav-btn is-active" data-nav="about">About</button>
+          <button type="button" class="nav-btn" data-nav="work">Selected Work</button>
+          <button type="button" class="nav-btn" data-nav="reflection">Reflection</button>
+          <!--<button type="button" class="nav-btn" data-nav="style">Style &amp; Canva</button>-->
+          <button type="button" class="nav-btn btn-cover" id="backCoverBtn">↺ Cover</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- === TAB 1: ABOUT === -->
+      <section class="view-panel is-active" id="view-about">
+        <div class="hero-panel">
+          <div>
+            <span class="hero-eyebrow">PROFILE · UTM · DATA ENGINEERING</span>
+            <h2 class="hero-title">Hi, I’m <span class="hl-yellow">Teo Ern Han</span>.<br />Building &amp; learning in CS.</h2>
+            <p class="hero-desc">
+              I’m a 1st year student in <strong>Bachelor of Computer Science (Data Engineering)</strong> at <strong>Universiti Teknologi Malaysia (UTM)</strong>. This e-portfolio documents my academic journey in <strong>SCST1133 Data Engineering Ecosystem</strong>, C++ programming, logic design, and cloud fundamentals.
+            </p>
+            <div class="chip-row">
+              <span class="stamp-chip y">SCST1133</span>
+              <span class="stamp-chip m">C++ Programming</span>
+              <span class="stamp-chip b">AWS Cloud</span>
+              <span class="stamp-chip">Digital Logic</span>
+              <span class="stamp-chip">Discrete Structures</span>
+            </div>
+            <div class="hero-actions">
+              <button type="button" class="btn-primary" data-nav="work">View Selected Work →</button>
+              <button type="button" class="btn-outline" data-nav="reflection">Read Reflection</button>
+              <a class="btn-outline" href="https://github.com/ernhan623" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">GitHub ↗</a>
+              <a class="btn-outline" href="https://www.linkedin.com/in/teo-ern-han-18524a412?" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">LinkedIn ↗</a>
+            </div>
+          </div>
+
+          <div class="profile-card">
+            <img src="assets/jiuzhaigou.jpg" alt="Teo Ern Han" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;" />
+            <div class="polaroid-cap">UTM · DATA ENGINEERING STUDENT · 2026</div>
+          </div>
+        </div>
+
+        <div class="section-head">
+          <div>
+            <h3 class="section-title">Interactive Sticker Desk</h3>
+            <p class="section-sub">Original academic &amp; creative SVG stickers styled after your reference palette. Hover to tilt, or drag them around.</p>
+          </div>
+          <button type="button" class="btn-outline" id="resetStickersBtn">Reset Stickers</button>
+        </div>
+        <div class="sticker-board" id="stickerBoard" aria-label="Draggable sticker playground">
+          <!-- Laptop / Code -->
+          <div class="drag-sticker" data-sticker="laptop" style="left:6%; top:22%; width:108px;">
+            <svg viewBox="0 0 110 80">
+              <rect x="14" y="10" width="82" height="52" rx="8" fill="#F7F8F4" stroke="#F7F8F4" stroke-width="8"/>
+              <rect x="6" y="60" width="98" height="10" rx="5" fill="#F7F8F4" stroke="#F7F8F4" stroke-width="8"/>
+              <rect x="16" y="12" width="78" height="48" rx="6" fill="#262A23" stroke="#313029" stroke-width="2.5"/>
+              <text x="55" y="41" text-anchor="middle" fill="#E9D453" font-family="Space Mono, monospace" font-size="14" font-weight="700">&lt;/&gt;</text>
+              <rect x="8" y="60" width="94" height="9" rx="4" fill="#BAC09C" stroke="#313029" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <!-- Cloud AWS -->
+          <div class="drag-sticker" data-sticker="cloud" style="left:25%; top:44%; width:96px;">
+            <svg viewBox="0 0 88 64">
+              <path d="M22 48 H68 A12 12 0 0 0 68 24 A16 16 0 0 0 37 18 A13 13 0 0 0 22 48 Z" fill="#F7F8F4" stroke="#F7F8F4" stroke-width="8" stroke-linejoin="round"/>
+              <path d="M22 48 H68 A12 12 0 0 0 68 24 A16 16 0 0 0 37 18 A13 13 0 0 0 22 48 Z" fill="#4373B2" stroke="#313029" stroke-width="2.5" stroke-linejoin="round"/>
+              <text x="44" y="40" text-anchor="middle" fill="#F7F8F4" font-family="Space Mono, monospace" font-size="11" font-weight="700">CLOUD</text>
+            </svg>
+          </div>
+          <!-- Camera -->
+          <div class="drag-sticker" data-sticker="camera" style="left:43%; top:16%; width:108px;">
+            <svg viewBox="0 0 110 76">
+              <rect x="6" y="14" width="98" height="54" rx="12" fill="#F7F8F4" stroke="#F7F8F4" stroke-width="8"/>
+              <rect x="10" y="18" width="90" height="46" rx="8" fill="#E9D453" stroke="#313029" stroke-width="2.5"/>
+              <rect x="20" y="10" width="22" height="10" rx="3" fill="#313029"/>
+              <circle cx="56" cy="41" r="15" fill="#F7F8F4" stroke="#313029" stroke-width="2.5"/>
+              <circle cx="56" cy="41" r="8" fill="#313029"/>
+              <rect x="78" y="25" width="12" height="7" rx="2" fill="#DA4A43"/>
+            </svg>
+          </div>
+          <!-- Logic Chip -->
+          <div class="drag-sticker" data-sticker="chip" style="left:60%; top:46%; width:82px;">
+            <svg viewBox="0 0 84 84">
+              <rect x="18" y="18" width="48" height="48" rx="8" fill="#F7F8F4" stroke="#F7F8F4" stroke-width="10"/>
+              <path d="M30 8 V18 M42 8 V18 M54 8 V18 M30 66 V76 M42 66 V76 M54 66 V76 M8 30 H18 M8 42 H18 M8 54 H18 M66 30 H76 M66 42 H76 M66 54 H76" stroke="#313029" stroke-width="3" stroke-linecap="round"/>
+              <rect x="18" y="18" width="48" height="48" rx="8" fill="#69B59A" stroke="#313029" stroke-width="2.5"/>
+              <text x="42" y="46" text-anchor="middle" fill="#262A23" font-family="Space Mono, monospace" font-size="11" font-weight="700">0101</text>
+            </svg>
+          </div>
+          <!-- Notebook -->
+          <div class="drag-sticker" data-sticker="notebook" style="left:74%; top:14%; width:78px;">
+            <svg viewBox="0 0 80 96">
+              <rect x="10" y="8" width="60" height="80" rx="8" fill="#F7F8F4" stroke="#F7F8F4" stroke-width="8"/>
+              <rect x="14" y="10" width="54" height="76" rx="6" fill="#CD6432" stroke="#313029" stroke-width="2.5"/>
+              <line x1="24" y1="10" x2="24" y2="86" stroke="#313029" stroke-width="2.5"/>
+              <rect x="31" y="28" width="28" height="14" rx="2" fill="#F7F8F4" stroke="#313029" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <!-- Star Stamp -->
+          <div class="drag-sticker" data-sticker="star" style="left:85%; top:52%; width:72px;">
+            <svg viewBox="0 0 80 80">
+              <path d="M40 6 L49 28 L72 30 L54 45 L60 68 L40 55 L20 68 L26 45 L8 30 L31 28 Z" fill="#F7F8F4" stroke="#F7F8F4" stroke-width="8" stroke-linejoin="round"/>
+              <path d="M40 6 L49 28 L72 30 L54 45 L60 68 L40 55 L20 68 L26 45 L8 30 L31 28 Z" fill="#DA4A43" stroke="#313029" stroke-width="2.5" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="drag-sticker" data-sticker="my1" style="left:10%; top:58%; width:90px;">
+            <img src="assets/hikun.png" alt="Sticker 1" draggable="false" style="width:100%;height:auto;display:block;pointer-events:none;" />
+          </div>
+          <div class="drag-sticker" data-sticker="my2" style="left:36%; top:56%; width:90px;">
+            <img src="assets/lawoo.png" alt="Sticker 2" draggable="false" style="width:100%;height:auto;display:block;pointer-events:none;" />
+          </div>
+          <div class="drag-sticker" data-sticker="my3" style="left:72%; top:56%; width:90px;">
+            <img src="assets/uglyfish.png" alt="Sticker 3" draggable="false" style="width:100%;height:auto;display:block;pointer-events:none;" />
+          </div>
+          <div class="drag-sticker" data-sticker="my3" style="left:90%; top:70%; width:80px;">
+            <img src="assets/piplup.png" alt="Sticker 3" draggable="false" style="width:100%;height:auto;display:block;pointer-events:none;" />
+          </div>
+          <div class="board-hint">Drag any sticker ✦</div>
+          <div class="board-hint">Drag any sticker ✦</div>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <span class="info-tag">01 · CORE FOCUS</span>
+            <h3>Data &amp; Systems</h3>
+            <p>Connecting data engineering concepts (SCST1133) with foundational programming in C++ and cloud infrastructure.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-tag">02 · DESIGN MINDSET</span>
+            <h3>Human-Centered</h3>
+            <p>Applying Design Thinking, interviewing, and Figma prototyping to solve real campus and everyday problems.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-tag">03 · HOSTING</span>
+            <h3>GitHub Pages Ready</h3>
+            <p>Pure single-file HTML/CSS/JS with zero build tools — rename it to <code>index.html</code> and push directly to your repo.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- === TAB 2: SELECTED WORK === -->
+      <section class="view-panel" id="view-work">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Selected Work</h2>
+            <p class="section-sub">Click any card to read the description, view the talk/event photo, read my reflection, and open the LinkedIn report.</p>
+          </div>
+        </div>
+        <div class="filter-bar" id="filterBar">
+          <button type="button" class="filter-pill is-active" data-filter="all">All</button>
+          <button type="button" class="filter-pill" data-filter="assignments">Assignments</button>
+          <button type="button" class="filter-pill" data-filter="project">Project</button>
+          <button type="button" class="filter-pill" data-filter="industry">Industry Talk</button>
+        </div>
+        <div class="work-grid" id="workGrid"></div>
+      </section>
+
+      <!-- === TAB 3: REFLECTION === -->
+      <section class="view-panel" id="view-reflection">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Course Reflection</h2>
+            <p class="section-sub">Notebook-style cards for your SCST1133 reflection. You can also add or remove draft notes below (saved locally in your browser).</p>
+          </div>
+        </div>
+        <div class="reflection-grid" id="reflectionGrid"></div>
+
+        <form class="note-form" id="reflectionForm">
+          <input type="text" id="refTitle" maxlength="48" placeholder="Entry title (e.g., What surprised me in Figma prototyping)" />
+          <textarea id="refText" maxlength="400" placeholder="Write a quick reflection paragraph to keep as a draft..."></textarea>
+          <div class="note-form-row">
+            <div class="color-picker-row" id="tapeColors" aria-label="Choose tape color">
+              <span style="font-size:12.5px;font-weight:700;">Tape color:</span>
+              <button type="button" class="color-dot is-selected" data-color="#E9D453" style="background:#E9D453;" title="Mustard Yellow"></button>
+              <button type="button" class="color-dot" data-color="#BAC09C" style="background:#BAC09C;" title="Sage Green"></button>
+              <button type="button" class="color-dot" data-color="#F4CFCB" style="background:#F4CFCB;" title="Blush Brick"></button>
+              <button type="button" class="color-dot" data-color="#C8E6DB" style="background:#C8E6DB;" title="Mint Teal"></button>
+            </div>
+            <button type="submit" class="btn-primary">Pin Reflection +</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- === TAB 4: STYLE & CANVA === -->
+      <section class="view-panel" id="view-style">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Extracted Style &amp; Canva Guide</h2>
+            <p class="section-sub">Same retro zine color palette extracted from your references — zero celebrity photos included. Click any swatch to copy its HEX code.</p>
+          </div>
+        </div>
+        <div class="swatch-grid" id="swatchGrid"></div>
+
+        <div class="code-box">
+          <div class="code-box-head">
+            <span style="font-family:var(--font-mono);font-size:12px;color:#E9D453;">style-tokens.css</span>
+            <button type="button" class="btn-outline" id="copyCssBtn" style="padding:6px 14px;font-size:12px;">Copy :root CSS</button>
+          </div>
+          <pre id="cssSnippet">:root {
+  --bg-page: #F0EFDE;       /* Warm Cream Paper */
+  --bg-sage: #BAC09C;       /* Sage Green Card */
+  --bg-moss: #C5CCB1;       /* Soft Moss Surface */
+  --bg-sticker: #F7F8F4;    /* Warm White Sticker Border */
+  --ink-primary: #262A23;   /* Olive Charcoal Ink */
+  --ink-espresso: #313029;  /* Deep Espresso Outline */
+  --accent-yellow: #E9D453; /* Vintage Mustard Yellow */
+  --accent-red: #DA4A43;    /* Film Brick Red */
+  --accent-orange: #CD6432; /* Terracotta Orange */
+  --accent-blue: #4373B2;   /* Retro Denim Blue */
+  --accent-mint: #69B59A;   /* Soft Mint Teal */
+}</pre>
+        </div>
+
+        <div class="canva-tip">
+          <h3>How to Customize with Canva Assets</h3>
+          <ol>
+            <li>Design your own portrait frame, cute doodles, or project cover thumbnails in <strong>Canva</strong> using the HEX colors above.</li>
+            <li>Export decorative stickers as <strong>PNG with Transparent Background</strong> into an <code>assets/</code> folder beside <code>index.html</code>.</li>
+            <li>Replace the dashed <code>.portrait-slot</code> boxes and SVG stickers with <code>&lt;img src="assets/your-file.png"&gt;</code>.</li>
+            <li>Push <code>index.html</code> and <code>assets/</code> to your <strong>GitHub Pages</strong> repo — all entrance, hover, drag, and modal animations stay intact.</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>SCST1133 E-PORTFOLIO · UNIVERSITI TEKNOLOGI MALAYSIA</span>
+      <span><a href="https://github.com/ernhan623" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">GITHUB.COM/ERNHAN623</a> · 2026</span>
+    </footer>
+  </div>
+
+  <!-- ============== PROJECT DETAIL MODAL ============== -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">×</button>
+      <span class="modal-tag" id="modalTag"></span>
+      <h3 id="modalTitle"></h3>
+      <div id="modalPhotoArea"></div>
+      <div class="modal-section-label">About This Work</div>
+      <p id="modalDesc"></p>
+      <div class="modal-section-label">My Reflection</div>
+      <div class="modal-reflection" id="modalReflection"></div>
+      <div class="modal-section-label">Skills &amp; Takeaways</div>
+      <div class="chip-row" id="modalSkills" style="margin-bottom:4px;"></div>
+      <div class="modal-actions">
+        <a class="btn-linkedin" id="modalLinkedin" href="#" target="_blank" rel="noopener noreferrer">View Report on LinkedIn ↗</a>
+        <button type="button" class="btn-outline" id="modalDoneBtn">Close</button>
+      </div>
     </div>
   </div>
-</section> 
-  <section id="academics" class="post">
-    <h2>Academics</h2>
-    <p>Your courses and projects.</p>
-  </section>
-  <section id="education" class="post">
-    <h2>Education</h2>
-    <p>&bull; SMJK Pei Hwa (2020-2024)<br>
-	   &bull; UTM Foundation (2025-2026)<br>
-	   &bull; UTM </p>
-  </section>
-  <section id="leadership" class="post">
-    <h2>Leadership</h2>
-    <p>🚑 Pengerusi St.John Ambulance Malaysia (2024)<br>
-	   🦁 Setiausaha Kelab LEO (2024)<br>
-	   👩‍💼 Ketua Disiplin Pusat Sumber Lembaga Pengawas (2024)<br>
-	   👩‍💼 AJK Student Leader Board (2024)
-	</p>
-  </section>
-  <section id="achievements" class="post">
-    <h2>Achievements</h2>
-    <p>Your awards </p>
-  </section>
-  <section id="skills" class="post">
-    <h2>Skills</h2>
-    <ul>
-      <li>C++,HTML,Github</li>
-    </ul>
-  </section>
-</div>
 
-				<!-- Footer -->
-					<footer id="footer">
-						<section>
-							<form method="post" action="#">
-								<div class="fields">
-									<div class="field">
-										<label for="name">Name</label>
-										<input type="text" name="name" id="name" />
-									</div>
-									<div class="field">
-										<label for="email">Email</label>
-										<input type="text" name="email" id="email" />
-									</div>
-									<div class="field">
-										<label for="message">Message</label>
-										<textarea name="message" id="message" rows="3"></textarea>
-									</div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Send Message" /></li>
-								</ul>
-							</form>
-						</section>
-						<section class="split contact">
-							<section class="alt">
-								<h3>Address</h3>
-								<p>1234 Somewhere Road #87257<br />
-								Nashville, TN 00000-0000</p>
-							</section>
-							<section>
-								<h3>Phone</h3>
-								<p><a href="#">(000) 000-0000</a></p>
-							</section>
-							<section>
-								<h3>Email</h3>
-								<p><a href="#">info@untitled.tld</a></p>
-							</section>
-							<section>
-								<h3>Social</h3>
-								<ul class="icons alt">
-									<li><a href="#" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
-									<li><a href="#" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
-									<li><a href="#" class="icon brands alt fa-instagram"><span class="label">Instagram</span></a></li>
-									<li><a href="#" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-								</ul>
-							</section>
-						</section>
-					</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-				<!-- Copyright -->
-					<div id="copyright">
-						<ul><li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
-					</div>
+  <script>
+    const PROJECTS = [
+      {
+        id: "assignment_1",
+        cat: "assignments",
+        code: "SCST1133",
+        title: "Assignment 1 — Creative Thinking",
+        badge: "Assignment 1",
+        bg: "#E9D453",
+        image: "", // Put photo path here, e.g. "assets/creative-thinking.jpg"
+        short: "Write a short 1-sentence summary about your Creative Thinking assignment here.",
+        detail: "Describe what you worked on for Assignment 1 (Creative Thinking) — the topic, activities, key concepts discussed, and what you produced.",
+        reflection: "Write your personal reflection here: what challenged you, what inspired new ideas, and how creative thinking helps in Computer Science.",
+        skills: ["Creative Thinking", "Problem Solving", "Communication"],
+        linkedinUrl: "" // Paste your LinkedIn post/report URL here, e.g. "https://www.linkedin.com/posts/..."
+      },
+      {
+        id: "assignment_2",
+        cat: "assignments",
+        code: "SCST1133",
+        title: "Assignment 2 — ORTECH",
+        badge: "Assignment 2",
+        bg: "#BAC09C",
+        image: "", // Put photo path here, e.g. "assets/ortech.jpg"
+        short: "Write a short 1-sentence summary about the ORTECH assignment / talk here.",
+        detail: "Share the details of Assignment 2 (ORTECH) — key takeaways from the session or report, technologies introduced, and what stood out to you.",
+        reflection: "Write your personal reflection here: what did you learn from ORTECH, and how does it connect to your Data Engineering studies at UTM?",
+        skills: ["Industry Insight", "Reporting", "Data Engineering"],
+        linkedinUrl: "" // Paste your LinkedIn post/report URL here
+      },
+      {
+        id: "project_dt",
+        cat: "project",
+        code: "SCST1133",
+        title: "Project — Design Thinking",
+        badge: "Project · Featured",
+        bg: "#C8E6DB",
+        image: "", // Put photo path here, e.g. "assets/design-thinking.jpg"
+        short: "Team-based user research, interviews, ideation, and interactive Figma prototype.",
+        detail: "Documented the full Design Thinking process — from empathizing with users and defining problem statements to building and iterating on a prototype with my team.",
+        reflection: "Write your personal reflection here: how teamwork, user interviews, and iteration shaped our final solution.",
+        skills: ["Design Thinking", "Figma", "User Interviews", "Teamwork"],
+        linkedinUrl: "" // Paste your LinkedIn post/report URL here
+      },
+      {
+        id: "assignment_3",
+        cat: "assignments",
+        code: "SCST1133",
+        title: "Assignment 3 — TBA",
+        badge: "TBA",
+        bg: "#F4CFCB",
+        image: "", // Put photo path here when ready
+        short: "Details and report for Assignment 3 will be updated here once released.",
+        detail: "To be announced. Replace this placeholder with your Assignment 3 description after completion.",
+        reflection: "To be added after completing Assignment 3.",
+        skills: ["Upcoming", "SCST1133"],
+        linkedinUrl: "" // Paste your LinkedIn post/report URL here
+      },
+      {
+        id: "industry_talk",
+        cat: "industry",
+        code: "SCST1133",
+        title: "Industry Visit — TBA",
+        badge: "Industry Visit / Talk",
+        bg: "#D8E4F3",
+        image: "", // Put event photo path here when ready, e.g. "assets/industry-talk.jpg"
+        short: "Industry visit / talk summary, attendance photo, and report coming soon.",
+        detail: "To be announced. Add the speaker/company name, date, and key lessons learned from the industry talk or visit.",
+        reflection: "To be added after attending the industry talk / visit.",
+        skills: ["Industry Exposure", "Career Readiness", "Networking"],
+        linkedinUrl: "" // Paste your LinkedIn post/report URL here
+      }
+    ];
 
-			</div>
+    const PALETTE_SWATCHES = [
+      { name: "Warm Cream Paper", hex: "#F0EFDE", role: "Page background" },
+      { name: "Sage Green", hex: "#BAC09C", role: "Primary card / hero" },
+      { name: "Soft Moss", hex: "#C5CCB1", role: "Secondary surfaces" },
+      { name: "Sticker White", hex: "#F7F8F4", role: "Polaroid & sticker border" },
+      { name: "Olive Charcoal", hex: "#262A23", role: "Primary text" },
+      { name: "Espresso Ink", hex: "#313029", role: "Outlines & offset shadows" },
+      { name: "Mustard Yellow", hex: "#E9D453", role: "Highlights & active tabs" },
+      { name: "Film Brick Red", hex: "#DA4A43", role: "Hover & accent badges" },
+      { name: "Terracotta Orange", hex: "#CD6432", role: "Secondary warm accent" },
+      { name: "Retro Denim Blue", hex: "#4373B2", role: "Cloud & tech accent" },
+      { name: "Soft Mint Teal", hex: "#69B59A", role: "Chip & logic accent" }
+    ];
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+    // Toast & Clipboard helpers
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("is-show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("is-show"), 2100);
+    }
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(successMsg);
+      } catch (_) {
+        showToast("Please copy manually.");
+      }
+      document.body.removeChild(ta);
+    }
 
-	</body>
+    // Cover Gate Entrance
+    const coverGate = document.getElementById("coverGate");
+    const siteShell = document.getElementById("siteShell");
+    document.getElementById("enterBtn").addEventListener("click", () => {
+      coverGate.classList.add("is-hidden");
+      siteShell.classList.add("is-visible");
+    });
+    document.getElementById("backCoverBtn").addEventListener("click", () => {
+      coverGate.classList.remove("is-hidden");
+      siteShell.classList.remove("is-visible");
+    });
+
+    // Navigation
+    function switchView(name) {
+      document.querySelectorAll(".view-panel").forEach(p => p.classList.remove("is-active"));
+      const target = document.getElementById("view-" + name);
+      if (target) target.classList.add("is-active");
+      document.querySelectorAll(".nav-btn[data-nav]").forEach(b => {
+        b.classList.toggle("is-active", b.dataset.nav === name);
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    document.querySelectorAll("[data-nav]").forEach(el => {
+      el.addEventListener("click", () => switchView(el.dataset.nav));
+    });
+
+    // Selected Work Grid + Filter
+    let currentFilter = "all";
+    function renderWork() {
+      const grid = document.getElementById("workGrid");
+      const list = currentFilter === "all" ? PROJECTS : PROJECTS.filter(p => p.cat === currentFilter);
+      grid.innerHTML = list.map(p => `
+        <article class="work-card" data-project-id="${p.id}">
+          <span class="work-tape" aria-hidden="true"></span>
+          <div class="work-cover" style="background:${p.bg};${p.image ? "padding:4px;" : ""}">
+            ${p.image
+              ? `<img class="work-cover-img" src="${esc(p.image)}" alt="${esc(p.title)}" />`
+              : `<span class="cover-code">${esc(p.code)}</span>
+                 <strong style="font-family:var(--font-display);font-size:17px;color:var(--ink-primary);line-height:1.25;">${esc(p.title)}</strong>
+                 <span style="font-family:var(--font-mono);font-size:10.5px;color:var(--ink-espresso);opacity:0.78;">[ Add talk / work photo ]</span>`
+            }
+          </div>
+          <div class="work-meta">
+            <span class="work-title">${p.title}</span>
+            <span class="work-badge">${p.badge}</span>
+          </div>
+          <p class="work-desc">${p.short}</p>
+        </article>
+      `).join("");
+      grid.querySelectorAll("[data-project-id]").forEach(card => {
+        card.addEventListener("click", () => openModal(card.dataset.projectId));
+      });
+    }
+    document.getElementById("filterBar").addEventListener("click", (e) => {
+      const btn = e.target.closest(".filter-pill");
+      if (!btn) return;
+      currentFilter = btn.dataset.filter;
+      document.querySelectorAll(".filter-pill").forEach(b => b.classList.toggle("is-active", b === btn));
+      renderWork();
+    });
+
+    // Project Modal
+    const modalBackdrop = document.getElementById("modalBackdrop");
+    function openModal(id) {
+      const p = PROJECTS.find(item => item.id === id);
+      if (!p) return;
+      document.getElementById("modalTag").textContent = `${p.code} · ${p.badge}`;
+      document.getElementById("modalTitle").textContent = p.title;
+      const photoArea = document.getElementById("modalPhotoArea");
+      photoArea.innerHTML = p.image
+        ? `<img class="modal-photo" src="${esc(p.image)}" alt="${esc(p.title)} photo" />`
+        : `<div class="modal-placeholder">[ Photo slot — add your image to <code>assets/</code> and set <code>image: "assets/photo.jpg"</code> in code ]</div>`;
+      document.getElementById("modalDesc").textContent = p.detail;
+      document.getElementById("modalReflection").textContent = p.reflection;
+      document.getElementById("modalSkills").innerHTML = p.skills.map(sk => `<span class="stamp-chip">${esc(sk)}</span>`).join("");
+      const liBtn = document.getElementById("modalLinkedin");
+      if (p.linkedinUrl && p.linkedinUrl.startsWith("http")) {
+        liBtn.href = p.linkedinUrl;
+        liBtn.textContent = "View Report on LinkedIn ↗";
+        liBtn.classList.remove("is-disabled");
+      } else {
+        liBtn.removeAttribute("href");
+        liBtn.textContent = "LinkedIn Report (Add URL Soon)";
+        liBtn.classList.add("is-disabled");
+      }
+      modalBackdrop.classList.add("is-open");
+    }
+    function closeModal() { modalBackdrop.classList.remove("is-open"); }
+    document.getElementById("modalCloseBtn").addEventListener("click", closeModal);
+    document.getElementById("modalDoneBtn").addEventListener("click", closeModal);
+    modalBackdrop.addEventListener("click", (e) => { if (e.target === modalBackdrop) closeModal(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+
+    // Draggable Sticker Desk
+    const DEFAULT_POS = {
+      laptop: { left: "6%", top: "22%" },
+      cloud: { left: "25%", top: "44%" },
+      camera: { left: "43%", top: "16%" },
+      chip: { left: "60%", top: "46%" },
+      notebook: { left: "74%", top: "14%" },
+      star: { left: "85%", top: "52%" }
+    };
+    const board = document.getElementById("stickerBoard");
+    let topZ = 5;
+    board.querySelectorAll(".drag-sticker").forEach(sticker => {
+      let dragging = false, startX = 0, startY = 0, origLeft = 0, origTop = 0;
+      sticker.addEventListener("pointerdown", (e) => {
+        dragging = true;
+        sticker.classList.add("is-dragging");
+        sticker.style.zIndex = ++topZ;
+        const rect = sticker.getBoundingClientRect();
+        const bRect = board.getBoundingClientRect();
+        origLeft = rect.left - bRect.left;
+        origTop = rect.top - bRect.top;
+        sticker.style.left = origLeft + "px";
+        sticker.style.top = origTop + "px";
+        startX = e.clientX;
+        startY = e.clientY;
+        sticker.setPointerCapture(e.pointerId);
+      });
+      sticker.addEventListener("pointermove", (e) => {
+        if (!dragging) return;
+        const bRect = board.getBoundingClientRect();
+        const nx = Math.max(0, Math.min(bRect.width - sticker.offsetWidth, origLeft + (e.clientX - startX)));
+        const ny = Math.max(0, Math.min(bRect.height - sticker.offsetHeight, origTop + (e.clientY - startY)));
+        sticker.style.left = nx + "px";
+        sticker.style.top = ny + "px";
+      });
+      const stopDrag = (e) => {
+        if (!dragging) return;
+        dragging = false;
+        sticker.classList.remove("is-dragging");
+        try { sticker.releasePointerCapture(e.pointerId); } catch (_) {}
+      };
+      sticker.addEventListener("pointerup", stopDrag);
+      sticker.addEventListener("pointercancel", stopDrag);
+    });
+    document.getElementById("resetStickersBtn").addEventListener("click", () => {
+      board.querySelectorAll(".drag-sticker").forEach(s => {
+        const pos = DEFAULT_POS[s.dataset.sticker];
+        if (pos) { s.style.left = pos.left; s.style.top = pos.top; s.style.zIndex = 2; }
+      });
+      showToast("Stickers reset ✦");
+    });
+
+    // Reflection Cards (with localStorage)
+    const REF_KEY = "utm_eportfolio_reflections_v1";
+    const DEFAULT_REFS = [
+      { id: "r1", title: "What I Learned", body: "Working through SCST1133 helped me see how data engineering connects with real user needs — not just databases, but interviewing, prototyping, and communicating technical ideas clearly.", tape: "#E9D453", date: "2026-12" },
+      { id: "r2", title: "Challenges & Growth", body: "Balancing C++ debugging, discrete proofs, and collaborative video/Figma deadlines pushed me to document decisions earlier and break big tasks into smaller, testable milestones.", tape: "#BAC09C", date: "2026-12" },
+      { id: "r3", title: "Next Steps", body: "Next, I plan to replace these placeholders with real screenshots, finish deploying this site on GitHub Pages, and keep adding projects as I advance through my CS degree at UTM.", tape: "#C8E6DB", date: "2026-12" }
+    ];
+    function loadRefs() {
+      try {
+        const raw = localStorage.getItem(REF_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) return parsed;
+        }
+      } catch (_) {}
+      return DEFAULT_REFS.slice();
+    }
+    function saveRefs(list) {
+      try { localStorage.setItem(REF_KEY, JSON.stringify(list)); } catch (_) {}
+    }
+    let reflections = loadRefs();
+    let selectedTape = "#E9D453";
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, ch => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[ch]));
+    }
+    function renderReflections() {
+      const grid = document.getElementById("reflectionGrid");
+      grid.innerHTML = reflections.map(r => `
+        <article class="journal-card">
+          <span class="washi" style="background:${r.tape};" aria-hidden="true"></span>
+          <h3>${esc(r.title)}</h3>
+          <p>${esc(r.body)}</p>
+          <div class="date-stamp">
+            <span>${esc(r.date)}</span>
+            <button type="button" class="note-del" data-del-id="${r.id}">Remove</button>
+          </div>
+        </article>
+      `).join("");
+      grid.querySelectorAll("[data-del-id]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          reflections = reflections.filter(r => r.id !== btn.dataset.delId);
+          saveRefs(reflections);
+          renderReflections();
+          showToast("Reflection removed");
+        });
+      });
+    }
+    document.getElementById("tapeColors").addEventListener("click", (e) => {
+      const dot = e.target.closest(".color-dot");
+      if (!dot) return;
+      selectedTape = dot.dataset.color;
+      document.querySelectorAll("#tapeColors .color-dot").forEach(d => d.classList.toggle("is-selected", d === dot));
+    });
+    document.getElementById("reflectionForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const titleEl = document.getElementById("refTitle");
+      const textEl = document.getElementById("refText");
+      const body = textEl.value.trim();
+      if (!body) { showToast("Write a short reflection first."); return; }
+      reflections.push({
+        id: "r_" + Date.now(),
+        title: titleEl.value.trim() || "New Reflection",
+        body,
+        tape: selectedTape,
+        date: new Date().toISOString().slice(0, 7)
+      });
+      saveRefs(reflections);
+      titleEl.value = "";
+      textEl.value = "";
+      renderReflections();
+      showToast("Reflection pinned ✦");
+    });
+
+    // Style Swatches
+    function renderSwatches() {
+      const grid = document.getElementById("swatchGrid");
+      grid.innerHTML = PALETTE_SWATCHES.map(s => `
+        <button type="button" class="swatch-card" data-hex="${s.hex}">
+          <div class="swatch-color" style="background:${s.hex};"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">${s.name}</div>
+            <div class="swatch-hex">${s.hex}</div>
+            <div class="swatch-role">${s.role}</div>
+          </div>
+        </button>
+      `).join("");
+      grid.querySelectorAll(".swatch-card").forEach(btn => {
+        btn.addEventListener("click", () => copyText(btn.dataset.hex, `Copied ${btn.dataset.hex}`));
+      });
+    }
+    document.getElementById("copyCssBtn").addEventListener("click", () => {
+      copyText(document.getElementById("cssSnippet").textContent, "Copied :root CSS variables");
+    });
+
+    // Init
+    renderWork();
+    renderReflections();
+    renderSwatches();
+  </script>
+</body>
 </html>
